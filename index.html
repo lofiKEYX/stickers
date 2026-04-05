@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafío 2 - Condiciones</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main>
+
+    <section class="card">
+      <h2 class="section-title">Reto 1 — Borde toggle</h2>
+      <img id="img-reto1" src="assets/img/sticker1.png" alt="sticker">
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Reto 2 — Pedir stickers</h2>
+      <div class="stickers-grid">
+        <div class="sticker-item">
+          <img src="assets/img/sticker1.png" alt="Sticker 1">
+          <input id="cant1" type="number" min="0" max="10" value="0" oninput="calcularStickers()">
+        </div>
+        <div class="sticker-item">
+          <img src="assets/img/sticker2.png" alt="Sticker 2">
+          <input id="cant2" type="number" min="0" max="10" value="0" oninput="calcularStickers()">
+        </div>
+        <div class="sticker-item">
+          <img src="assets/img/sticker3.png" alt="Sticker 3">
+          <input id="cant3" type="number" min="0" max="10" value="0" oninput="calcularStickers()">
+        </div>
+      </div>
+      <p id="resultado-stickers"></p>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Reto 3 — Password secreto</h2>
+      <div class="selects-row">
+        <select id="dig1" class="fire-select">
+          <option>1</option><option>2</option><option>3</option><option>4</option>
+          <option>5</option><option>6</option><option>7</option><option>8</option><option>9</option>
+        </select>
+        <span class="dash-sep">—</span>
+        <select id="dig2" class="fire-select">
+          <option>1</option><option>2</option><option>3</option><option>4</option>
+          <option>5</option><option>6</option><option>7</option><option>8</option><option>9</option>
+        </select>
+        <span class="dash-sep">—</span>
+        <select id="dig3" class="fire-select">
+          <option>1</option><option>2</option><option>3</option><option>4</option>
+          <option>5</option><option>6</option><option>7</option><option>8</option><option>9</option>
+        </select>
+        <button class="btn-ingresar" onclick="verificarPassword()">Ingresar</button>
+      </div>
+      <p id="resultado-password"></p>
+    </section>
+
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

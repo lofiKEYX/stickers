@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Orbitron:wght@700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Rajdhani', sans-serif;
+  background-image: url('../img/fondo.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  min-height: 100vh;
+  color: #fff;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 5, 0, 0.72);
+  z-index: 0;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.section-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.3rem;
+  color: #ffd700;
+  text-shadow: 0 0 12px #ff8c00, 0 0 30px #ff4500;
+  letter-spacing: 2px;
+  margin-bottom: 28px;
+  border-left: 4px solid #ff8c00;
+  padding-left: 14px;
+}
+
+.card {
+  background: rgba(255, 140, 0, 0.07);
+  border: 1px solid rgba(255, 165, 0, 0.3);
+  border-radius: 16px;
+  padding: 32px;
+  backdrop-filter: blur(6px);
+}
+
+/* ---- RETO 1 ---- */
+#img-reto1 {
+  display: block;
+  max-width: 280px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 2px solid transparent;
+}
+
+#img-reto1:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 20px rgba(255, 69, 0, 0.5);
+}
+
+#img-reto1.con-borde {
+  border: 2px solid red;
+  box-shadow: 0 0 18px red;
+}
+
+/* ---- RETO 2 ---- */
+.stickers-grid {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.sticker-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.sticker-item img {
+  width: 130px;
+  border-radius: 8px;
+  filter: drop-shadow(0 0 8px rgba(255, 165, 0, 0.5));
+}
+
+.sticker-item input[type="number"] {
+  width: 80px;
+  padding: 8px;
+  text-align: center;
+  border-radius: 8px;
+  border: 2px solid #ff8c00;
+  background: rgba(0, 0, 0, 0.5);
+  color: #ffd700;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.sticker-item input[type="number"]:focus {
+  border-color: #ffd700;
+  box-shadow: 0 0 10px #ffd700;
+}
+
+.sticker-item input[type="number"]::-webkit-inner-spin-button {
+  opacity: 1;
+  filter: invert(1);
+}
+
+#resultado-stickers {
+  margin-top: 20px;
+  font-size: 1.25rem;
+  font-family: 'Orbitron', sans-serif;
+  color: #ffd700;
+  text-shadow: 0 0 10px #ff8c00;
+  min-height: 32px;
+}
+
+/* ---- RETO 3 ---- */
+.selects-row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.fire-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background: linear-gradient(135deg, #1a0500 0%, #3d0f00 50%, #1a0500 100%);
+  border: 2px solid #ff8c00;
+  border-radius: 10px;
+  color: #ffd700;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.4rem;
+  width: 72px;
+  height: 60px;
+  text-align: center;
+  cursor: pointer;
+  outline: none;
+  box-shadow: 0 0 10px rgba(255, 140, 0, 0.4), inset 0 0 12px rgba(255, 69, 0, 0.15);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.fire-select:focus,
+.fire-select:hover {
+  border-color: #ffd700;
+  box-shadow: 0 0 18px #ff8c00, inset 0 0 16px rgba(255, 200, 0, 0.1);
+}
+
+.fire-select option {
+  background: #1a0500;
+  color: #ffd700;
+  font-size: 1.2rem;
+}
+
+.dash-sep {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2rem;
+  color: #ff8c00;
+  text-shadow: 0 0 8px #ff4500;
+}
+
+.btn-ingresar {
+  padding: 12px 32px;
+  background: linear-gradient(135deg, #ff8c00, #ff4500);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0 14px rgba(255, 100, 0, 0.6);
+  transition: transform 0.18s, box-shadow 0.18s;
+  letter-spacing: 1px;
+}
+
+.btn-ingresar:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 26px rgba(255, 200, 0, 0.7);
+}
+
+#resultado-password {
+  margin-top: 18px;
+  font-size: 1.2rem;
+  font-family: 'Orbitron', sans-serif;
+  min-height: 32px;
+  text-shadow: 0 0 10px currentColor;
+}
+
+#resultado-password.ok {
+  color: #00e676;
+}
+
+#resultado-password.fail {
+  color: #ff3d00;
+}
